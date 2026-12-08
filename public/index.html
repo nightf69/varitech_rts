@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TriWing : Tête de pont</title>
+<meta name="claude:search" content="TriWing : Tête de pont est un jeu de stratégie en temps réel en 3D, jouable à la souris et au clavier. Le joueur bâtit une base sur un astéroïde, extrait du minerai, produit des appareils transformables (Chasseur, Strider, Titan) et doit détruire le Nid-mère d'un essaim de créatures avant que ses vagues ne détruisent son vaisseau, la Citadelle. Vue de dessus, robots et vaisseaux blancs, créatures violettes et vertes. Autres noms : RTS, jeu de stratégie spatial, mecha.">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body>
+<canvas id="vue"></canvas>
+<canvas id="calque"></canvas>
+
+<div id="haut">
+  <span class="res" title="Minerai : la Citadelle et les foreuses en produisent"><i class="pastille or"></i><b id="minerai">0</b> minerai</span>
+  <span class="res" title="Énergie utilisée / produite. Chaque appareil et chaque bâtiment en consomme"><i class="pastille bleu"></i><b id="energie">0 / 0</b> énergie</span>
+  <span class="res"><b id="horloge">0:00</b></span>
+  <span class="res alerte" id="vague" hidden></span>
+</div>
+<div id="messages"></div>
+<div id="aide" hidden></div>
+
+<div id="bas">
+  <div id="mini"><canvas id="carte" width="220" height="220"></canvas></div>
+  <div id="fiche"></div>
+  <div id="panneau">
+    <div class="rang"><span class="etiq">Ordres</span><div id="commandes" class="grille"></div><div id="canon" class="grille"></div></div>
+    <div class="rang"><span class="etiq">Bâtir</span><div id="construire" class="grille"></div></div>
+    <div class="rang"><span class="etiq">Produire</span><div id="produire" class="grille"></div></div>
+  </div>
+</div>
+
+<div id="accueil">
+  <div class="carton">
+    <img src="assets/keyart.webp" alt="">
+    <div class="texte">
+      <h1>TriWing : Tête de pont</h1>
+      <p>La Citadelle s’est posée sur un astéroïde que la Nuée colonise. Au nord-est, le Nid-mère pond sans arrêt. Il faut le détruire avant que ses vagues n’emportent la Citadelle.</p>
+      <ul>
+        <li>Clic gauche ou cadre : sélectionner. Clic droit : déplacer ou attaquer.</li>
+        <li>C, X, T : passer en Chasseur, Strider, Titan. A : avancer en attaquant. S : stop. H : tenir.</li>
+        <li>Une foreuse se pose sur un gisement tenu par un Titan.</li>
+        <li>B : canon principal de la Citadelle. Espace : revenir à la Citadelle. P : pause.</li>
+        <li>Flèches, bords de l’écran ou minicarte : déplacer la vue. Molette : zoom.</li>
+        <li>Maj + chiffre : former un groupe. Chiffre : le rappeler, deux fois pour y aller.</li>
+        <li>+ et - : vitesse du jeu. M : couper le son.</li>
+      </ul>
+      <div id="charge"><div id="charge-fond"><div id="charge-barre"></div></div>Chargement des modèles</div>
+      <button id="lancer" hidden>Lancer la mission</button>
+    </div>
+  </div>
+</div>
+
+<div id="fin" hidden>
+  <div class="carton petit">
+    <div class="texte">
+      <h1 id="fin-titre"></h1>
+      <p id="fin-texte"></p>
+      <p id="fin-stats"></p>
+      <button id="rejouer">Rejouer</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

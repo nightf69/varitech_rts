@@ -1,0 +1,19 @@
+{
+  "name": "tete-de-pont",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TriWing : Tête de pont. Jeu de stratégie en temps réel dans l'univers de TRIWING.",
+  "scripts": {
+    "start": "node serveur.mjs",
+    "test": "node test/sim.test.mjs",
+    "test:navigateur": "node test/fumee.cjs",
+    "artifact": "node tools/artifact.mjs"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4",
+    "@gltf-transform/extensions": "^4",
+    "@gltf-transform/functions": "^4",
+    "sharp": "^0.33"
+  }
+}
