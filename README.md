@@ -71,9 +71,9 @@ L'équilibrage a été réglé sur ces parties automatiques : le joueur automati
 
 ## Modèles 3D
 
-Les douze modèles d'appareils, le Frelon, le Bourdon, le Dévoreur, la Citadelle et l'astéroïde viennent de TRIWING. Les quinze autres ont été générés avec Higgsfield pour ce jeu ; les identifiants des jobs sont dans `Higgsfield/jobs.md`.
+Les douze modèles d'appareils, le Frelon, le Bourdon, le Dévoreur, la Citadelle et l'astéroïde viennent de TRIWING. Neuf d'entre eux (les trois modes du Faucon, les Chasseurs de la Rapière et du Bastion, le Frelon, le Bourdon, le Dévoreur, la Citadelle) sont les versions haute définition du 29 novembre 2026. Les quinze autres modèles ont été générés avec Higgsfield pour ce jeu. Les identifiants de tous les jobs sont dans `Higgsfield/jobs.md`.
 
-Les maillages bruts font 20 000 à 50 000 triangles. `tools/alleger.mjs` les ramène à quelques milliers et recalcule leur texture :
+Les maillages bruts font 20 000 à 113 000 triangles. `tools/alleger.mjs` les ramène à quelques milliers et recalcule leur texture :
 
 ```bash
 npm install

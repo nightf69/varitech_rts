@@ -28,3 +28,22 @@ Premières versions écartées des robots 12 et 13 (tête trop proche d'un mecha
 
 Les fichiers de `public/assets/` sont les versions allégées par `tools/alleger.mjs` (2 000 à 10 000 triangles, texture de 512 ou 1 024 px).
 Les maillages bruts (30 000 triangles, 5 à 7 Mo chacun) restent téléchargeables depuis Higgsfield avec les identifiants ci-dessus.
+
+## Modèles repris de TRIWING en haute définition (8 décembre 2026)
+
+Neuf modèles viennent de la branche `claude/beautiful-darwin-447znl` de `nightf69/varitech2` (commit `3df1d01`, Meshy 7, 27 000 à 113 000 triangles). Le détail de leur génération est dans `Higgsfield/prompts.md` de ce dépôt-là. Aucun crédit dépensé ici : ils ont seulement été allégés avec `tools/alleger.mjs`.
+
+| Fichier | Job Higgsfield d'origine | Triangles et texture dans ce jeu |
+|---|---|---|
+| `jet.glb` | `d2081713-337f-49f6-b208-dd28f12b6c22` | 8 000, 1 024 px |
+| `strider.glb` | `3db62081-7886-4ac1-b880-5a6cbfc06771` | 8 000, 1 024 px |
+| `titan.glb` | `c1897ff0-fc97-43c0-8f0c-f97d26292cfb` | 8 000, 1 024 px |
+| `rapiere_jet.glb` | `e967ba00-4bd6-4399-a75d-c2a34fea613b` | 8 000, 1 024 px |
+| `bastion_jet.glb` | `0b3c8a4d-805f-4770-a867-82f4cd604dd2` | 8 000, 1 024 px |
+| `drone.glb` | `4ae901bb-ba8b-42b9-96bd-11bd98467f5a` | 2 000, 512 px |
+| `bomber.glb` | `ed66e72f-50d9-4821-b30e-b62c1c250d39` | 3 000, 512 px |
+| `cruiser.glb` | `717203e3-3757-4c62-a5ae-e6ac4824fb16` | 10 000, 1 024 px |
+| `carrier.glb` | `378c193a-7ff2-479a-911a-7af394bb0be0` | 18 000, 2 048 px |
+
+La carte émissive du Frelon, du Bourdon et du Dévoreur est ajoutée à leur couleur pendant l'allègement (`tools/prepare.mjs`).
+Les sept autres modèles d'appareils et l'astéroïde sont restés à l'ancienne qualité.
