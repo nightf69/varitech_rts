@@ -1,0 +1,6 @@
+jeu.lobsternation.org {
+	root * /var/www/jeu.lobsternation.org
+	encode gzip
+	file_server
+	header Cache-Control "no-cache"
+}
